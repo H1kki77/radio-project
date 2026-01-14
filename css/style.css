@@ -1,0 +1,322 @@
+* {
+	box-sizing: border-box;
+	padding: 0;
+	margin: 0;
+}
+
+.container {
+	position: relative;
+	max-width: 1140px;
+	margin: 0 auto;
+}
+
+.title {
+	text-align: center;
+	text-transform: uppercase;
+	font-weight: 900;
+}
+
+.title__big {
+	font-size: 80px;
+	line-height: 80px;
+	color: #FFF;
+}
+
+.btn {
+	display: block;
+	min-width: 315px;
+	min-height: 72px;
+	margin: 0 auto;
+	padding: 0 25px;
+	background: linear-gradient(0deg, #FF4D00 0%, #FEB05D 100%);
+	border-radius: 4px;
+	font-size: 21px;
+	text-align: center;
+	text-transform: uppercase;
+	font-weight: medium;
+	text-shadow: -1px -1px 0 rgba(0, 0, 0, 0.22);
+	color: #FFF;
+	cursor: pointer;
+}
+
+.promo .btn {
+	margin-top: 75px;
+}
+
+.title__colored {
+	color: #F9BF3B;
+	font-size: 41px;
+	line-height: 41px;
+}
+
+.promo {
+	background: url('../img/main_bg.jpg') center center / cover no-repeat;
+	padding: 22px 0 53px;
+
+}
+
+.logo__img {
+	display: block;
+	margin: 0 auto;
+}
+
+.logo__text {
+	text-align: center;
+	margin-top: 13px;
+	font-size: 16px;
+	line-height: normal;
+	color: #FFF;
+	text-transform: uppercase;
+	font-weight: 500;
+}
+
+.promo h1 {
+	margin-top: 52px;
+}
+
+.promo h2 {
+	margin-top: 12px;
+}
+
+.promo__text {
+	font-size: 21px;
+	line-height: 28px;
+	color: #FFF;
+	text-align: center;
+	margin-top: 20px;
+	font-weight: 500;
+}
+
+.promo__text span {
+	color: #F9BF3B;
+	text-transform: uppercase;
+}
+
+.promo__more-text {
+	margin-top: 75px;
+	font-size: 15px;
+	font-weight: 500;
+	color: #FFF;
+	text-align: center;
+	text-transform: uppercase;
+}
+
+.promo__more-img {
+	display: block;
+	margin: 10px auto 0 auto;
+}
+
+.intensive {
+	background-color: #EFEFEF;
+	padding: 80px 0;
+}
+
+.intensive__title {
+	text-align: center;
+	font-size: 30px;
+	color: #252525;
+	font-weight: 500;
+	text-transform: uppercase;
+}
+
+.divider {
+	width: 220px;
+	height: 5px;
+	background: #F9BF3B;
+	margin: 16px auto;
+}
+
+.intensive__subtitle {
+	text-align: center;
+	font-size: 23px;
+	color: #4A4A4A;
+	font-weight: 500;
+}
+
+.intensive__descr {
+	font-size: 16px;
+	line-height: 21px;
+	color: #4A4A4A;
+	text-align: center;
+	margin-top: 15px;
+	font-weight: 300;
+}
+
+.intensive__wrapper {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 42px;
+	column-gap: 30px;
+}
+
+.intensive__item {
+	max-width: 360px;
+}
+
+.intensive__img {
+	width: 100%;
+}
+
+.info {
+	background-color: #0F0B0B;
+	padding: 100px 0 140px 0;
+	min-height: 564px;
+}
+
+.info__title {
+	color: #F9BF3B;
+	font-size: 30px;
+	text-align: right;
+}
+
+.info__text {
+	position: relative;
+	z-index: 2;
+	text-align: right;
+	font-size: 16px;
+	color: #FFF;
+	font-weight: 300;
+	margin-top: 19px;
+	padding-left: 390px;
+}
+
+.info__text.medium {
+	font-weight: 500;
+}
+
+.info__img {
+	position: absolute;
+	top: 91px;
+	left: -83px;
+	z-index: 1;
+}
+
+.skills {
+	background: url('../img/secondary_bg.jpg') center center / cover no-repeat;
+	padding: 80px 0 102px 0;
+}
+
+.skills__title {
+	color: #EFEFEF;
+	font-size: 30px;
+	font-weight: 400;
+}
+
+.divider {
+	margin-top: 12px;
+}
+
+.skills__wrapper {
+	display: flex;
+	justify-content: space-around;
+	margin-top: 40px;
+
+}
+
+.skills__item {
+	text-align: center;
+	width: 224px;
+}
+
+.skills__round {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 0 auto;
+	width: 115px;
+	height: 115px;
+	border-radius: 100%;
+	background-color: #F9BF3B;
+}
+
+.skills__desc {
+	font-size: 16px;
+	font-weight: 300;
+	color: #EFEFEF;
+	margin-top: 18px;
+}
+
+.present {
+	background-color: #EFEFEF;
+	padding: 80px 0;
+}
+
+.present__img {
+	display: block;
+	margin: 0 auto;
+}
+
+.present__desc {
+	text-align: center;
+	margin-top: 80px;
+	font-size: 30px;
+	line-height: 1.5;
+}
+
+.present__btn {
+	margin-top: 60px;
+}
+
+.webinar {
+	padding: 50px 0;
+	background-color: #0F0B0B;
+}
+
+.webinar__img {
+	display: block;
+	margin: 0 auto;
+}
+
+.webinar__title {
+	font-size: 30px;
+	margin-top: 40px;
+	font-weight: 500;
+	color: #FFF;
+}
+
+.webinar__subtitle {
+	font-size: 36px;
+	line-height: 36px;
+	font-weight: 900;
+	color: #F9BF3B;
+	margin-top: 20px;
+}
+
+.webinar__desc {
+	text-align: center;
+	font-size: 23px;
+	font-weight: 500;
+	color: #EFEFEF;
+	margin-top: 20px;
+}
+
+.footer {
+	background-color: #1A1A1A;
+	padding: 58px 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.footer__link,
+.footer__paragraph {
+	color: #888888;
+}
+
+.footer__wrapper {
+	text-align: center;
+}
+
+.footer__phone {
+	text-decoration: none;
+}
+
+.footer__link:not(:last-child)::after {
+	content: '';
+	display: inline-block;
+	width: 1px;
+	height: 15px;
+	margin: 0 7px;
+	background-color: #888888;
+	vertical-align: middle;
+}
